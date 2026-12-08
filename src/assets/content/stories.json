@@ -9,7 +9,7 @@
         "thumbnail": "water-use-20_thumbnail.png"
       },
       "links": {
-        "code": "",
+        "code": "https://github.com/DOI-USGS/water-use-20",
         "external": "https://water.usgs.gov/vizlab/water-use-20/"
       }
     },
