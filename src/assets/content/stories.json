@@ -1,6 +1,19 @@
 {
   "items": [
     {
+      "id": "water-use-20",
+      "title": "Water use in the U.S., 2020",
+      "released": "12/17/2026",
+      "image": {
+        "alt": "Map of the lower 48 U.S. showing public supply water use, with darker colors concentrated around urban areas. Behind the map shows a faded-out timeseries of total water use broken down by category.",
+        "thumbnail": "water-use-20_thumbnail.png"
+      },
+      "links": {
+        "code": "",
+        "external": "https://water.usgs.gov/vizlab/water-use-20/"
+      }
+    },
+    {
       "id": "flood-game",
       "title": "Flood Decisions: A Flood-Risk Simulator",
       "released": "09/28/2026",
