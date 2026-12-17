@@ -2,6 +2,7 @@
   "items": [
     {
       "id": "flowTiles",
+      "links": { "code": "https://github.com/DOI-USGS/flow-tiles" },
       "title": "Flow tiles",
       "description": "Monthly tile maps summarizing streamflow conditions by state.",
       "intervals": [
@@ -639,7 +640,7 @@
             "thumbnail": "current-conditions-thumbnail.png"
           },
           "links": {
-            "code": "",
+            "code": "https://github.com/DOI-USGS/current-conditions-pipeline",
             "external": "https://water.usgs.gov/vizlab/current-conditions/"
           }
         }
@@ -662,7 +663,7 @@
             "thumbnail": "water-viz-hurricane-isaias-thumbnail.png"
           },
           "links": {
-            "code": "https://github.com/DOI-USGS/storm-flood-viz",
+            "code": "https://code.usgs.gov/wma/vizlab/storm-flood-viz",
             "external": "https://www.usgs.gov/media/videos/hurricane-isaias-animation-usgs-vizlab"
           }
         },
@@ -675,7 +676,7 @@
             "thumbnail": "water-viz-hurricane-helene-thumbnail.png"
           },
           "links": {
-            "code": "https://github.com/DOI-USGS/storm-flood-viz",
+            "code": "https://code.usgs.gov/wma/vizlab/storm-flood-viz",
             "external": "https://www.usgs.gov/media/videos/hurricane-helene-animation-usgs-vizlab"
           }
         },

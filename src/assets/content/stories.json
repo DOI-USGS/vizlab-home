@@ -9,7 +9,7 @@
         "thumbnail": "water-use-20_thumbnail.png"
       },
       "links": {
-        "code": "https://github.com/DOI-USGS/water-use-20",
+        "code": "https://code.usgs.gov/wma/vizlab/water-use-20",
         "external": "https://water.usgs.gov/vizlab/water-use-20/"
       }
     },
@@ -35,7 +35,7 @@
         "thumbnail": "streamflow-drought-forecasts_thumbnail.png"
       },
       "links": {
-        "code": "https://github.com/DOI-USGS/streamflow-drought-forecasts",
+        "code": "https://code.usgs.gov/wma/vizlab/streamflow-drought-forecasts",
         "external": "https://water.usgs.gov/vizlab/streamflow-drought-forecasts"
       }
     },
@@ -48,7 +48,7 @@
         "thumbnail": "modeling-drought_thumbnail.png"
       },
       "links": {
-        "code": "https://github.com/DOI-USGS/modeling-drought",
+        "code": "https://code.usgs.gov/wma/vizlab/modeling-drought",
         "external": "https://water.usgs.gov/vizlab/modeling-drought"
       }
     },
@@ -61,7 +61,7 @@
         "thumbnail": "water-availability_thumbnail.png"
       },
       "links": {
-        "code": "https://github.com/DOI-USGS/water-availability",
+        "code": "https://code.usgs.gov/wma/vizlab/water-availability",
         "external": "https://water.usgs.gov/vizlab/water-availability"
       }
     },
@@ -75,7 +75,7 @@
         "thumbnail": "earth-in-flux_thumbnail.webp"
       },
       "links": {
-        "code": "https://github.com/DOI-USGS/earth-in-flux",
+        "code": "https://code.usgs.gov/wma/vizlab/earth-in-flux",
         "external": "https://water.usgs.gov/vizlab/earth-in-flux/index.html"
       }
     },
@@ -88,7 +88,7 @@
         "thumbnail": "trout-and-climate_thumbnail.webp"
       },
       "links": {
-        "code": "https://github.com/DOI-USGS/trout_and_climate",
+        "code": "https://code.usgs.gov/wma/vizlab/trout_and_climate",
         "external": "https://water.usgs.gov/vizlab/trout-and-climate/index.html"
       }
     },
@@ -101,7 +101,7 @@
         "thumbnail": "vulnerability_thumbnail_no_text.png"
       },
       "links": {
-        "code": "https://github.com/DOI-USGS/vulnerability-indicators",
+        "code": "https://code.usgs.gov/wma/vizlab/vulnerability-indicators",
         "external": "https://water.usgs.gov/vizlab/vulnerability-indicators/"
       }
     },

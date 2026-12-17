@@ -36,9 +36,9 @@
         :href="codeHref"
         target="_blank"
         rel="noopener noreferrer"
-        :aria-label="`View ${title} code on GitHub`"
+        :aria-label="`View ${title} code on ${codeHost.label}`"
       >
-        <font-awesome-icon :icon="{ prefix: 'fab', iconName: 'github' }" />
+        <font-awesome-icon :icon="{ prefix: 'fab', iconName: codeHost.iconName }" />
       </a>
     </article>
   </li>
@@ -46,6 +46,7 @@
 
 <script setup>
 import { useAssetPathStore } from "@/stores/AssetPathStore.js"
+import { getCodeHost } from "@/utils/codeHost.js"
 
 const props = defineProps({
   item: {
@@ -67,6 +68,7 @@ const assetStore = useAssetPathStore()
 const title = props.item.title
 const externalHref = props.item.links.external
 const codeHref = props.item.links?.code
+const codeHost = getCodeHost(codeHref)
 const releaseDate = props.item.released
 const showReleaseDate = props.showReleaseDate
 
