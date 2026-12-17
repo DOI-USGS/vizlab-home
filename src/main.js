@@ -8,8 +8,8 @@ import { FontAwesomeIcon } from "@fortawesome/vue-fontawesome";
 import { faCode } from '@fortawesome/free-solid-svg-icons';
 
 // social icons
-import { faSquareXTwitter, faFacebookSquare, faGithub, faFlickr, faYoutubeSquare, faInstagram } from "@fortawesome/free-brands-svg-icons";
-library.add(faSquareXTwitter, faFacebookSquare, faGithub, faFlickr, faYoutubeSquare, faInstagram);
+import { faSquareXTwitter, faFacebookSquare, faGithub, faGitlab, faFlickr, faYoutubeSquare, faInstagram } from "@fortawesome/free-brands-svg-icons";
+library.add(faSquareXTwitter, faFacebookSquare, faGithub, faGitlab, faFlickr, faYoutubeSquare, faInstagram);
 
 library.add(faCode);
 

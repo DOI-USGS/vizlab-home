@@ -36,9 +36,9 @@
         :href="codeHref"
         target="_blank"
         rel="noopener noreferrer"
-        :aria-label="`View ${title} code on GitHub`"
+        :aria-label="`View ${title} code on ${codeHost.label}`"
       >
-        <font-awesome-icon :icon="{ prefix: 'fab', iconName: 'github' }" />
+        <font-awesome-icon :icon="{ prefix: 'fab', iconName: codeHost.iconName }" />
       </a>
     </article>
   </li>
@@ -67,6 +67,10 @@ const assetStore = useAssetPathStore()
 const title = props.item.title
 const externalHref = props.item.links.external
 const codeHref = props.item.links?.code
+// USGS GitLab is hosted at code.usgs.gov; all other code links are on GitHub
+const codeHost = codeHref?.startsWith("https://code.usgs.gov/")
+  ? { label: "GitLab", iconName: "gitlab" }
+  : { label: "GitHub", iconName: "github" }
 const releaseDate = props.item.released
 const showReleaseDate = props.showReleaseDate
 
