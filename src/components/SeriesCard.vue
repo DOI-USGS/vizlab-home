@@ -75,10 +75,10 @@
             :href="seriesCodeLink"
             target="_blank"
             rel="noopener noreferrer"
-            :aria-label="`View ${series?.title} code on GitHub`"
+            :aria-label="`View ${series?.title} code on ${seriesCodeHost.label}`"
           >
-            <font-awesome-icon :icon="{ prefix: 'fab', iconName: 'github' }" />
-            <span class="sr-only">Series GitHub link</span>
+            <font-awesome-icon :icon="{ prefix: 'fab', iconName: seriesCodeHost.iconName }" />
+            <span class="sr-only">Series {{ seriesCodeHost.label }} link</span>
           </a>
           <a
             v-if="latestCodeLink"
@@ -86,10 +86,10 @@
             :href="latestCodeLink"
             target="_blank"
             rel="noopener noreferrer"
-            :aria-label="`View ${latestEntry.title || series?.title} code on GitHub`"
+            :aria-label="`View ${latestEntry.title || series?.title} code on ${latestCodeHost.label}`"
           >
-            <font-awesome-icon :icon="{ prefix: 'fab', iconName: 'github' }" />
-            <span class="sr-only">Latest release GitHub link</span>
+            <font-awesome-icon :icon="{ prefix: 'fab', iconName: latestCodeHost.iconName }" />
+            <span class="sr-only">Latest release {{ latestCodeHost.label }} link</span>
           </a>
         </div>
       </div>
@@ -137,6 +137,7 @@
 </template>
 
 <script setup>
+import { getCodeHost } from "@/utils/codeHost.js"
 import { ref } from "vue"
 import { useAssetPathStore } from "@/stores/AssetPathStore.js"
 import { useDateStore } from "@/stores/DateStore.js"
@@ -202,6 +203,8 @@ const resolvePrimaryLink = (entry) => {
 const latestPrimaryLink = resolvePrimaryLink(latestEntry) || "#"
 const latestCodeLink = latestEntry.links?.code || ""
 const seriesCodeLink = props.series?.links?.code || ""
+const latestCodeHost = getCodeHost(latestCodeLink)
+const seriesCodeHost = getCodeHost(seriesCodeLink)
 const hasCodeIcon = Boolean(seriesCodeLink || latestCodeLink)
 
 const historyEntries = items

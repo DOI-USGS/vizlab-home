@@ -46,6 +46,7 @@
 
 <script setup>
 import { useAssetPathStore } from "@/stores/AssetPathStore.js"
+import { getCodeHost } from "@/utils/codeHost.js"
 
 const props = defineProps({
   item: {
@@ -67,10 +68,7 @@ const assetStore = useAssetPathStore()
 const title = props.item.title
 const externalHref = props.item.links.external
 const codeHref = props.item.links?.code
-// USGS GitLab is hosted at code.usgs.gov; all other code links are on GitHub
-const codeHost = codeHref?.startsWith("https://code.usgs.gov/")
-  ? { label: "GitLab", iconName: "gitlab" }
-  : { label: "GitHub", iconName: "github" }
+const codeHost = getCodeHost(codeHref)
 const releaseDate = props.item.released
 const showReleaseDate = props.showReleaseDate
 

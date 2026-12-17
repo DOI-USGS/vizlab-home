@@ -9,7 +9,7 @@
         "thumbnail": "water-use-20_thumbnail.png"
       },
       "links": {
-        "code": "https://github.com/DOI-USGS/water-use-20",
+        "code": "https://code.usgs.gov/wma/vizlab/water-use-20",
         "external": "https://water.usgs.gov/vizlab/water-use-20/"
       }
     },
@@ -101,7 +101,7 @@
         "thumbnail": "vulnerability_thumbnail_no_text.png"
       },
       "links": {
-        "code": "https://github.com/DOI-USGS/vulnerability-indicators",
+        "code": "https://code.usgs.gov/wma/vizlab/vulnerability-indicators",
         "external": "https://water.usgs.gov/vizlab/vulnerability-indicators/"
       }
     },
